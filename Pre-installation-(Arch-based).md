@@ -20,7 +20,7 @@ sudo pacman -Sy
 # Install packages for manual installation
 
 ```
-sudo pacman -Syu bash coreutils sudo grep sed awk curl rsync findutils unzip p7zip wget tmux postfix zip samba
+sudo pacman -Sy bash coreutils sudo grep sed awk curl rsync wget findutils tmux zip unzip p7zip postfix
 ```
 
 -------------------------
