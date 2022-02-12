@@ -20,7 +20,6 @@ These are the default values for the script configuration:
 ```
 script_bckp_delold=7
 script_log_delold=7
-script_update_ignore_failed_startups=0
 ```
 
 -------------------------

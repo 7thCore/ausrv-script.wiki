@@ -34,4 +34,6 @@ Install these packages if you're doing a manual instalaltion. Instructions are d
 
 - postfix
 
+- s-nail
+
 -------------------------

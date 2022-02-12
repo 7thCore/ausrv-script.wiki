@@ -17,7 +17,7 @@ sudo apt update
 # Install packages for manual installation
 
 ```
-sudo apt-get install bash coreutils sudo libpam-systemd grep sed gawk curl rsync wget findutils tmux zip unzip p7zip postfix
+sudo apt-get install bash coreutils sudo libpam-systemd grep sed gawk curl rsync wget findutils tmux zip unzip p7zip postfix s-nail
 ```
 
 -------------------------

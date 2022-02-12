@@ -17,14 +17,11 @@
 | `disable_services` | Disables all services. The server and the script will not start up on boot anymore. |
 | `reload_services` | Reloads all services, dependant on the configuration file. |
 | Server and console managment: ||
-| `start <server number>` | Start the server. If the server number is not specified the function will start all servers. |
-| `start_no_err <server number>` | Start the server but don't require confimation if in failed state. |
+| `start <server number>` | Start the server. If the server number is not specified the function will start all servers. To ignore any errors run the command with `ignore` |
 | `stop <server number>` | Stop the server. If the server number is not specified the function will stop all servers. |
 | `restart <server number>` | Restart the server. If the server number is not specified the function will restart all servers. |
 | `attach <server number>` | Attaches to the tmux session of the specified server. |
 | Backup managment: ||
 | `backup` | Backup files, if server running or not. |
-| `autobackup` | Automaticly backup files when server running. |
-| `delete_backup` | Delete old backups. |
 
 -------------------------
