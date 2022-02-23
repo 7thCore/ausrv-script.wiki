@@ -30,9 +30,7 @@ This script is using the Impostor server project. I am not part of this project 
 
 [[Pre-installation (Debian based)]]
 
-[[Package based installation]]
-
-[[Manual installation]]
+[[Installation]]
 
 [[Post-installation]]
 
