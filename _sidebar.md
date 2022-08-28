@@ -20,6 +20,8 @@
 
 [[Email configuration]]
 
+[[Timers]]
+
 [[Changelog]]
 
 [[License]]

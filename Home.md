@@ -40,6 +40,8 @@ This script is using the Impostor server project. I am not part of this project 
 
 [[Email configuration]]
 
+[[Timers]]
+
 [[Changelog]]
 
 [[License]]
